@@ -6,7 +6,7 @@ edition = "2018"
 build = "build.rs"
 
 [dependencies]
-approx = "0.5"
+approx = "0.7"
 factorial = { git = "https://github.com/berquist/factorial", rev = "3b33d3e971f771b60f8151aae57db824600d9292" }
 num-integer = "0.1"
 # num-traits = "*"
